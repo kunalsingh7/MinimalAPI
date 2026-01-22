@@ -1,0 +1,41 @@
+@MinimalAPI_HostAddress = http://localhost:5087
+
+GET {{MinimalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{MinimalAPI_HostAddress}}/games/
+Accept: application/json
+
+###
+GET {{MinimalAPI_HostAddress}}/computers/
+Accept: application/json
+
+###
+GET {{MinimalAPI_HostAddress}}/computers/8
+Accept: application/json
+
+###
+POST {{MinimalAPI_HostAddress}}/computers/
+Content-Type: application/json
+{
+    "Brand": "Asus",
+    "CPU"  : "i5",
+    "RAM"  : 16,
+    "GPU"  : "rtx",
+    "Price": 1100.0,
+    "GenareId": 1
+}
+###
+
+PUT {{MinimalAPI_HostAddress}}/computers/8
+Content-Type: application/json
+{
+    
+    "GenareId" : 2
+}
+
+###
+DELETE {{MinimalAPI_HostAddress}}/computers/5
+Accept: application/json
